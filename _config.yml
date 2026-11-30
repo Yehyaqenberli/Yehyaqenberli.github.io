@@ -1,0 +1,20 @@
+title: Yahya Ganbarli
+description: Security Research & Bug Bounty Writeups
+author: Yahya Ganbarli
+email: yahya.qemberov@gmail.com
+
+url: "https://yehyaqenberli.github.io"
+baseurl: ""
+
+permalink: /:title/
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
