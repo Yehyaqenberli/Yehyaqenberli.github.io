@@ -33,7 +33,7 @@ Security researcher focused on web application security, API vulnerabilities, an
 
 ## Acknowledgments
 
-- Payhawk (2026) - JWT Bypass + RLS Leak
+- European Fintech (2026) - JWT Bypass + RLS Leak
 
 ## Contact
 
