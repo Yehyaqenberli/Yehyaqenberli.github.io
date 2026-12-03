@@ -33,7 +33,21 @@ Security researcher focused on web application security, API vulnerabilities, an
 
 ## Acknowledgments
 
-- European Fintech (2026) - JWT Bypass + RLS Leak
+| Vendor | Vulnerability | Year |
+|--------|---------------|------|
+| European Fintech | JWT Signature Bypass + RLS Leak | 2026 |
+
+## CVE Research
+
+| ID | Product | Severity | Status |
+|----|---------|----------|--------|
+| SECURITY-4269 | Jenkins S3 Explorer Plugin | Critical | Confirmed |
+
+## Stats
+
+- Multiple critical vulnerabilities reported across fintech, payment, and SaaS platforms
+- Focus on authentication bypass, IDOR, cloud misconfigurations
+- Paid bounties received from multiple vendors
 
 ## Contact
 
